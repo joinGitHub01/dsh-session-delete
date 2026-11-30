@@ -1,0 +1,7 @@
+# dsh-session-delete bundle patch: one dual-face row (node half = the package
+# default export, browser half = ./client through the `dsh.client` declaration).
+# The row name MUST equal the package name: the client-modules node half
+# resolves `require.resolve('<row-name>/package.json')` to find the package.
+- insert:
+    - id: dsh-session-delete
+      name: '@joingithub01/dsh-session-delete'

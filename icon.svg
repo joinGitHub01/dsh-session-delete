@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Delete conversation">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#f5e9e7"/>
+  <path d="M22 24h20M27 24v-2.5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2V24M25 24l1.2 17.6A2.5 2.5 0 0 0 28.7 44h6.6a2.5 2.5 0 0 0 2.5-2.4L39 24" fill="none" stroke="#b3352c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29.5 29v9.5M34.5 29v9.5" stroke="#b3352c" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

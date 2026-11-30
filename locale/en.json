@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Delete conversation",
+    "description": "Adds Delete conversation to the sidebar session menu and permanently removes that session's stored log.",
+    "detail": "docs/DETAIL.md"
+  }
+}
